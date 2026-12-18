@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 250" role="img" aria-label="AP Legal Space logo">
+ <defs><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b32634"/><stop offset="1" stop-color="#761d2a"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#f7dd8a"/><stop offset=".55" stop-color="#c49a45"/><stop offset="1" stop-color="#8f6828"/></linearGradient><linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27303d"/><stop offset=".5" stop-color="#101722"/><stop offset="1" stop-color="#3d4654"/></linearGradient></defs>
+ <path d="M110 8 188 38v66c0 47-30 82-78 103-48-21-78-56-78-103V38Z" fill="url(#red)" stroke="#d0aa5b" stroke-width="3"/>
+ <path d="M57 75c17-26 40-34 53-34s36 8 53 34c-17-9-34-12-53-12s-36 3-53 12Z" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+ <g fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M110 56v96M75 75h70M110 66l-33 12m33-12 33 12M82 79 67 117m15-38 15 38m-30 0h30m44-38-15 38m15-38 15 38m-30 0h30M96 151h28m-14-3v11m-20 0h40"/><path d="M139 53c18 4 29 14 35 26-14-6-25-7-36-3 8 4 16 12 20 23-13-9-24-11-36-9" stroke-width="2.5"/></g>
+ <path d="M110 177l4.5 9.5 10.5 1.5-7.5 7.2 1.8 10.3-9.3-4.9-9.3 4.9 1.8-10.3-7.5-7.2 10.5-1.5Z" fill="url(#gold)"/>
+ <text x="110" y="238" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-weight="700" fill="url(#ink)">AP Legal Space</text>
+</svg>

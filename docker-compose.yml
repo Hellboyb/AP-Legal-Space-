@@ -1,0 +1,18 @@
+services:
+  ap-legal-space:
+    build: .
+    container_name: ap-legal-space
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DB_PATH: /app/data/ap-legal-space.sqlite
+      UPLOAD_DIR: /app/data/uploads
+    ports:
+      - "3000:3000"
+    volumes:
+      - apls-data:/app/data
+volumes:
+  apls-data:
