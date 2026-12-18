@@ -37,9 +37,16 @@ PC aur phone ko same records dikhane ke liye dono ko ek hi online backend URL us
 
 Public HTTPS hosting par Node server chalao, persistent database volume do, `.env` ke `APP_BASE_URL`, `GOOGLE_REDIRECT_URI` aur `APP_ORIGINS` update karo. Phir PC browser aur Android app dono mein wahi HTTPS URL use karo.
 
+## Settings ka use
+
+- Sign-in, account creation aur password change fields mein `Show` / `Hide` button diya gaya hai.
+- Settings → App preferences mein Light/Dark/System appearance, default opening page, Compact layout aur Reduce motion choose kar sakte ho.
+- Ye display preferences current browser ya phone par save hoti hain; dusre device par alag se set karni hongi.
+- Settings mein profile, password update, Google Drive, AI provider, data export/backup aur server address controls bhi hain.
+
 ## D. APK banana
 
-1. Android Studio + Android SDK install karo: <https://developer.android.com/studio>.
+1. Android Studio + Android SDK (API 23+) install karo: <https://developer.android.com/studio>.
 2. Ensure backend HTTPS par online hai. Android app mein sign-in screen ke Server URL field mein wahi backend URL do.
 3. Project folder mein `BUILD-APK.bat` run karo.
 4. Android Studio project khulega. **Build → Generate Signed Bundle / APK → APK** choose karo.

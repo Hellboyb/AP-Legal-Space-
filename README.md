@@ -19,6 +19,8 @@ Google Drive needs OAuth credentials from a Google Cloud project. The app never 
 - AP Chat with the user's own Gemini or OpenAI key (encrypted at rest; model configurable).
 - Data export ZIP containing records, conversation history and accessible owned documents; a JSON record snapshot can also be written to each lawyer's Drive.
 - Download Center for PC web access and published Android APK.
+- Show / Hide controls for sign-in, account creation, password change and AI API-key fields.
+- Basic app preferences for light/dark/system appearance, default opening page, compact layout and reduced motion. These preferences are stored locally on each browser/device.
 - PWA shell and Capacitor Android project configuration.
 
 ## Quick start on Windows
@@ -57,7 +59,7 @@ Use HTTPS. Back up the database and keep the host running. The server stores acc
 
 ## Build the Android APK
 
-1. Install Android Studio and its Android SDK (API 26+); the JDK bundled with Android Studio is sufficient.
+1. Install Android Studio and its Android SDK (API 23+); the JDK bundled with Android Studio is sufficient.
 2. Host the backend and know its HTTPS URL, or use your LAN URL for local device testing. Open AP Legal Space in the Android app and set the server URL on the sign-in page or Settings.
 3. Run `BUILD-APK.bat`. It adds/synchronizes the Capacitor Android platform and opens Android Studio.
 4. In Android Studio choose **Build → Generate Signed Bundle / APK → APK**. Create a signing keystore and store it somewhere safe. Anyone with the keystore can publish updates under that app identity.
