@@ -13,3 +13,7 @@ Not verified here:
 - No public hosting account, domain or Google OAuth client credentials were available to configure a live deployment.
 
 Run `INSTALL.bat`, `TEST.bat`, and `BUILD-APK.bat` on your Windows PC to complete those environment-specific steps.
+
+
+## Android minimum version
+This update uses Capacitor 7.6.x (Android API 23 / Android 6.0 minimum). Test on an actual Android 6 device; the device WebView must be compatible.

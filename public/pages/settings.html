@@ -21,20 +21,49 @@
     </div>
   </section>
 
-  <section class="panel-card settings-card">
-    <div class="settings-icon blue">⚙</div>
+  <section class="panel-card settings-card display-settings-card">
+    <div class="settings-icon blue">◐</div>
     <div class="settings-content">
-      <span class="eyebrow">BASIC SETTINGS</span>
-      <h3>App preferences</h3>
-      <p class="muted">Personalize how AP Legal Space looks and opens on this device.</p>
+      <span class="eyebrow">DISPLAY SETTINGS</span>
+      <h3>Personalize your workspace</h3>
+      <p class="muted">The current AP Legal Space design stays as the default. Choose a different look, font size and card style for this device whenever you like.</p>
       <form id="preferences-form" class="form-stack compact">
-        <label>Appearance
+        <label>Light / dark appearance
           <select id="preference-theme" name="theme">
             <option value="system">Use device setting</option>
             <option value="light">Light</option>
             <option value="dark">Dark</option>
           </select>
         </label>
+
+        <div class="display-choice-section">
+          <div class="display-choice-heading"><b>Workspace design</b><small>Choose one of 4 complete colour styles.</small></div>
+          <div class="display-design-grid">
+            <label class="display-design-option"><input type="radio" name="design" value="classic"><span class="design-swatch design-classic"><i></i><i></i><i></i></span><span class="choice-name">Classic</span><small>Original AP Legal Space</small></label>
+            <label class="display-design-option"><input type="radio" name="design" value="executive"><span class="design-swatch design-executive"><i></i><i></i><i></i></span><span class="choice-name">Executive</span><small>Navy blue & gold</small></label>
+            <label class="display-design-option"><input type="radio" name="design" value="warm"><span class="design-swatch design-warm"><i></i><i></i><i></i></span><span class="choice-name">Warm</span><small>Ivory & burgundy</small></label>
+            <label class="display-design-option"><input type="radio" name="design" value="contrast"><span class="design-swatch design-contrast"><i></i><i></i><i></i></span><span class="choice-name">High contrast</span><small>Clear black & white</small></label>
+          </div>
+        </div>
+
+        <label>Font size
+          <select id="preference-text-size" name="textSize">
+            <option value="standard">Standard</option>
+            <option value="large">Large — recommended</option>
+            <option value="extra-large">Extra large</option>
+          </select>
+        </label>
+
+        <div class="display-choice-section">
+          <div class="display-choice-heading"><b>Card design</b><small>Change the shape and depth of dashboard and content cards.</small></div>
+          <div class="display-card-grid">
+            <label class="display-card-option"><input type="radio" name="cardStyle" value="classic"><span class="card-style-preview card-preview-classic"><i></i><i></i></span><span class="choice-name">Classic</span></label>
+            <label class="display-card-option"><input type="radio" name="cardStyle" value="rounded"><span class="card-style-preview card-preview-rounded"><i></i><i></i></span><span class="choice-name">Rounded</span></label>
+            <label class="display-card-option"><input type="radio" name="cardStyle" value="outlined"><span class="card-style-preview card-preview-outlined"><i></i><i></i></span><span class="choice-name">Outlined</span></label>
+            <label class="display-card-option"><input type="radio" name="cardStyle" value="flat"><span class="card-style-preview card-preview-flat"><i></i><i></i></span><span class="choice-name">Flat</span></label>
+          </div>
+        </div>
+
         <label>Open this page after sign-in
           <select id="preference-start-page" name="startPage">
             <option value="dashboard">Dashboard</option>
@@ -52,8 +81,8 @@
           <span><b>Reduce motion</b><small>Limit interface animations and transitions.</small></span>
           <input id="preference-reduce-motion" name="reduceMotion" type="checkbox">
         </label>
-        <div class="button-row"><button class="btn btn-primary" type="submit">Save preferences</button></div>
-        <small class="helper-text">These display preferences are saved in this browser/device and do not change your account data.</small>
+        <div class="button-row"><button class="btn btn-primary" type="submit">Save display settings</button><button class="btn btn-soft" id="display-reset" type="button">Restore original design</button></div>
+        <small class="helper-text">Your selections are saved on this browser/device only. The original design remains the default for other users and devices.</small>
       </form>
     </div>
   </section>

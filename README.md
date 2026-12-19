@@ -59,7 +59,7 @@ Use HTTPS. Back up the database and keep the host running. The server stores acc
 
 ## Build the Android APK
 
-1. Install Android Studio and its Android SDK (API 23+); the JDK bundled with Android Studio is sufficient.
+1. Install Android Studio and Android SDK Platform 35 plus Build-Tools and Platform-Tools; the JDK bundled with Android Studio is sufficient. The current Capacitor 7 line targets Android 6.0 / API 23 minimum.
 2. Host the backend and know its HTTPS URL, or use your LAN URL for local device testing. Open AP Legal Space in the Android app and set the server URL on the sign-in page or Settings.
 3. Run `BUILD-APK.bat`. It adds/synchronizes the Capacitor Android platform and opens Android Studio.
 4. In Android Studio choose **Build → Generate Signed Bundle / APK → APK**. Create a signing keystore and store it somewhere safe. Anyone with the keystore can publish updates under that app identity.
@@ -77,3 +77,8 @@ Run `TEST.bat` or `npm test`. The included tests verify health, registration, da
 This is a functional source release, not a security-audited legal records platform. Before using real confidential client material, conduct an independent security review, test Google OAuth with multiple accounts, use a persistent HTTPS host, configure backups/retention, review privacy policy/terms, add audit logging and consider stronger session storage/rotation. JWTs are stored in browser local storage in this release, so XSS hardening and a security review are especially important. No end-to-end encryption is implemented. AI responses are not legal advice and citations are not automatically verified.
 
 See `SECURITY-AND-HOSTING.md` for the deployment and risk checklist.
+
+
+### Messaging media uploads
+
+Audio and video can be shared in private one-to-one chats. Set `MAX_MEDIA_UPLOAD_MB` on the server to control the per-file limit (default 50 MB). Media is stored in the sender's connected Google Drive and shared with the conversation partner; alternatively, explicitly enable local storage only on a suitable self-hosted deployment.

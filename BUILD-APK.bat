@@ -8,7 +8,9 @@ echo       AP LEGAL SPACE - ANDROID APK BUILDER
 echo  ==============================================
 echo.
 where node >nul 2>nul || (echo Node.js is required. Install from https://nodejs.org/ & pause & exit /b 1)
-if not exist node_modules (echo Installing npm packages...& npm install)
+echo Installing or updating npm packages for this project...
+npm install
+if errorlevel 1 goto fail
 if not exist node_modules\@capacitor\android (echo Capacitor Android package missing. Run npm install first.& pause & exit /b 1)
 if not exist android (echo Adding Android platform...& npx cap add android)
 if errorlevel 1 goto fail

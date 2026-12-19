@@ -34,3 +34,15 @@ test('local upload can be uploaded and downloaded',async()=>{
 });
 
 test.after(()=>{server.close();fs.rmSync(tmp,{recursive:true,force:true});});
+
+
+test('audio/video attachments can be sent in a private conversation',async()=>{
+ const a=await call('/api/auth/register',{method:'POST',body:{name:'Media Sender',email:'media-sender@example.com',password:'Media-Sender-Strong-2026'}});assert.equal(a.status,201);const ta=a.data.token;
+ const b=await call('/api/auth/register',{method:'POST',body:{name:'Media Recipient',email:'media-recipient@example.com',password:'Media-Recipient-Strong-2026'}});assert.equal(b.status,201);const tb=b.data.token;
+ const contact=await call('/api/contacts',{token:ta,method:'POST',body:{email:'media-recipient@example.com'}});assert.equal(contact.status,201);
+ const conversation=await call('/api/messages/conversations',{token:ta,method:'POST',body:{userId:b.data.user.id}});assert.equal(conversation.status,201);const cid=conversation.data.conversationId;
+ const form=new FormData();form.append('file',new Blob(['fake-mp4-media'],{type:'video/mp4'}),'sample.mp4');
+ const sent=await fetch(base+`/api/messages/${cid}/upload`,{method:'POST',headers:{Authorization:`Bearer ${ta}`},body:form});assert.equal(sent.status,201);const sentData=await sent.json();assert.equal(sentData.message.attachment_name,'sample.mp4');assert.equal(sentData.message.attachment_mime,'video/mp4');
+ const inbox=await call(`/api/messages/${cid}`,{token:tb});assert.equal(inbox.status,200);assert.equal(inbox.data.messages.length,1);assert.equal(inbox.data.messages[0].document_id,sentData.message.document_id);
+ const download=await fetch(base+`/api/documents/${sentData.message.document_id}/download`,{headers:{Authorization:`Bearer ${tb}`}});assert.equal(download.status,200);assert.equal(await download.text(),'fake-mp4-media');
+});

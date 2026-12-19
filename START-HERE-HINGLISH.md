@@ -46,7 +46,7 @@ Public HTTPS hosting par Node server chalao, persistent database volume do, `.en
 
 ## D. APK banana
 
-1. Android Studio + Android SDK (API 23+) install karo: <https://developer.android.com/studio>.
+1. Android Studio + Android SDK Platform 35, Build-Tools aur Platform-Tools install karo (Capacitor 7 ke saath Android 6 / API 23 minimum target hai): <https://developer.android.com/studio>.
 2. Ensure backend HTTPS par online hai. Android app mein sign-in screen ke Server URL field mein wahi backend URL do.
 3. Project folder mein `BUILD-APK.bat` run karo.
 4. Android Studio project khulega. **Build → Generate Signed Bundle / APK → APK** choose karo.

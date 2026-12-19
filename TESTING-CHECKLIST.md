@@ -31,3 +31,17 @@
 - [ ] Build and sign Android APK; install on a test device.
 - [ ] Add signed APK to `public/downloads/ap-legal-space.apk`; verify Download Center shows true size/version.
 - [ ] Verify backups restore correctly before production.
+
+
+## Messaging and media checks
+
+- [ ] Dashboard shows Messages and Contacts shortcuts.
+- [ ] Sidebar shows Messages and Contacts directly under Dashboard.
+- [ ] Add a registered AP Legal Space user as a contact.
+- [ ] Start a private one-to-one chat and send/receive text.
+- [ ] Search conversations by contact name.
+- [ ] Send an MP3/M4A/WAV audio file and verify the recipient can play or download it.
+- [ ] Send an MP4/MOV/WebM video file and verify the recipient can play or download it.
+- [ ] Confirm an account that is not in the conversation cannot download its attachment.
+- [ ] Confirm uploads over `MAX_MEDIA_UPLOAD_MB` are rejected with a clear message.
+- [ ] Check chat background and text contrast on desktop, Android 4G and Android 5G devices.
